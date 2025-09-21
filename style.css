@@ -1,0 +1,288 @@
+body {
+	font-family: Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+	background-color: #d9eeed;
+	color: #333;
+}
+
+/* Header */
+.header {
+	height: 80px;
+	background-color: #f4e656;
+	color: #33773d;
+	padding: 10px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+	position: sticky;
+	top: 0;
+	z-index: 999;
+}
+
+.logo {
+	margin-right: 20px;
+}
+
+.logo img {
+	width: 100px;
+	height: 70px;
+}
+
+/* Navigation */
+.navigation {
+	margin-top: 10px;
+}
+
+.navigation ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	gap: 20px;
+	align-items: center;
+}
+
+.navigation ul li {
+	display: inline-block;
+}
+
+.navigation ul li a {
+	text-decoration: none;
+	color: #3c2d2d;
+	font-size: 25px;
+	padding: 5px 10px;
+	border-radius: 5px;
+	transition: all 0.3s ease;
+}
+
+.navigation ul li a:hover {
+	color: #fff;
+	background-color: #3c2d2d;
+	text-decoration: none;
+}
+
+form {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+form input[type="text"] {
+	padding: 5px 10px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+}
+
+form input[type="button"] {
+	background-color: #3c2d2d;
+	color: #fff;
+	border: none;
+	padding: 6px 12px;
+	border-radius: 4px;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+}
+
+form input[type="button"]:hover {
+	background-color: #5a3c3c;
+}
+
+.welcome-message {
+	padding: 20px;
+	text-align: center;
+	animation: fadeInUp 1s ease-out;
+}
+
+.welcome-message h1 {
+	font-size: 24px;
+	color: #333;
+	margin-bottom: 10px;
+}
+
+.welcome-message p {
+	font-size: 16px;
+	max-width: 800px;
+	margin: 0 auto;
+	line-height: 1.6;
+}
+
+/* Rooms */
+.rooms {
+	padding: 20px;
+}
+
+.rooms h2 {
+	text-align: center;
+	margin-bottom: 20px;
+}
+
+.rooms ul {
+	list-style: none;
+	display: flex;
+	justify-content: center;
+	gap: 30px;
+	flex-wrap: wrap;
+	padding: 0;
+}
+
+.rooms ul li {
+	width: 300px;
+	background: #fff;
+	padding: 15px;
+	border-radius: 10px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+	transition: transform 0.3s ease;
+	text-align: center;
+}
+
+.rooms ul li:hover {
+	transform: translateY(-5px);
+}
+
+.rooms ul li img {
+	width: 100%;
+	border-radius: 8px;
+	margin-bottom: 10px;
+}
+
+/* AWARDS Section */
+.AWARDS {
+	text-align: left;
+	padding: 100px;
+	color: #333;
+	animation: fadeIn 1s ease;
+}
+
+/* Location Section */
+.location {
+	padding: 100px;
+	font-size: 25px;
+	color: #333;
+	animation: fadeIn 1s ease;
+}
+
+/* Contact Section */
+.contact {
+	padding: 100px;
+	font-size: 25px;
+	color: #333;
+	animation: fadeIn 1s ease;
+}
+
+/* Footer */
+.footer {
+	width: 100%;
+	background-size: cover;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	background-color: #f4e656;
+	gap: 15px;
+	padding: 20px;
+	box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.footer a {
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	width: 60px;
+	height: 60px;
+	border-radius: 50%;
+	background-color: transparent;
+	transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.footer a:hover {
+	background-color: rgba(0, 0, 0, 0.05);
+	transform: scale(1.1);
+}
+
+.footer img {
+	width: 40px;
+	height: 40px;
+}
+
+/* Copyright text */
+.footer p {
+	font-size: 19px;
+	color: #3c2d2d;
+	margin: 0;
+	text-align: center;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+	from {
+		opacity: 0;
+		transform: translateY(30px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+	}
+	to {
+		opacity: 1;
+	}
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+	.header {
+		flex-direction: column;
+		align-items: flex-start;
+		height: auto;
+	}
+
+	.navigation ul {
+		flex-direction: column;
+		gap: 10px;
+		width: 100%;
+	}
+
+	.navigation ul li {
+		display: block;
+		width: 100%;
+	}
+
+	form {
+		flex-direction: column;
+		align-items: flex-start;
+		width: 100%;
+	}
+
+	.rooms ul {
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.rooms ul li {
+		width: 90%;
+	}
+
+	.AWARDS, .location, .contact {
+		padding: 30px;
+		font-size: 16px;
+	}
+
+	.footer {
+		gap: 10px;
+	}
+
+	.welcome-message h1 {
+		font-size: 22px;
+	}
+
+	.navigation ul li a {
+		font-size: 20px;
+	}
+}
